@@ -1,0 +1,11 @@
+# WebStorm
+.idea/
+
+# Node modules
+node_modules/
+
+# Build
+dist/
+
+# System
+.DS_Store
